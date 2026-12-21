@@ -16,6 +16,17 @@ This design is not part of the original project. All credit goes to its designer
 
 The file names were tidied after download; the contents are unchanged.
 
+### Plain STLs (`stl-t70/`)
+
+The `.3mf` files are Bambu Studio projects and may not open in other slicers. `stl-t70/` holds the four T70 parts exported from that project as plain STLs, already turned to the designer's print orientation:
+
+| File | Part |
+|------|------|
+| `main_body.stl` | Main body |
+| `slider_holder.stl` | Slider holder |
+| `fork_2_lug.stl` | 2-lug fork |
+| `fork_3_lug_30deg.stl` | 3-lug fork (30°) |
+
 ## Parts (T70 project)
 
 | Part | Size (mm) | Notes |
